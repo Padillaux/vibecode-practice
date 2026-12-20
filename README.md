@@ -1,2 +1,6 @@
-# vibecode-practice
-This is where I learn how to vibe code.
+# Vibe Code Practice
+
+A collection of my vibe-coded web projects built with Claude.
+
+### Projects
+* **[Ledger — Personal Finance Dashboard](https://github.io)** — My first vibe-coded personal finance dashboard.
